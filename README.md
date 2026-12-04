@@ -31,7 +31,7 @@ python3 domain_watcher.py          # continuous, every check_interval seconds
 python3 domain_watcher.py --once   # single cycle, then exit
 ```
 
-`.github/workflows/watcher.yml` runs `--once` every 15 minutes on GitHub Actions
+`.github/workflows/watcher.yml` runs `--once` every hour on GitHub Actions
 and commits `state.json` back. In that mode the Actions schedule, not
 `check_interval`, sets the frequency.
 
