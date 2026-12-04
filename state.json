@@ -5,9 +5,6 @@
   "adamfond.ru": {
     "notified": false
   },
-  "al-huda.online": {
-    "notified": false
-  },
   "al-huda.ru": {
     "notified": false
   },
@@ -62,13 +59,7 @@
   "desha-center.ru": {
     "notified": false
   },
-  "djigitfitness.online": {
-    "notified": false
-  },
   "djigitfitness.ru": {
-    "notified": false
-  },
-  "dnk-labs.online": {
     "notified": false
   },
   "dnk-labs.ru": {
@@ -86,13 +77,7 @@
   "fingram95.ru": {
     "notified": false
   },
-  "finsstart.online": {
-    "notified": false
-  },
   "finsstart.ru": {
-    "notified": false
-  },
-  "firstlookstudio.online": {
     "notified": false
   },
   "firstlookstudio.ru": {
@@ -101,25 +86,16 @@
   "gassa.ru": {
     "notified": false
   },
-  "gidlaw.online": {
-    "notified": false
-  },
   "gidlaw.ru": {
     "notified": false
   },
   "govzait.ru": {
     "notified": false
   },
-  "greenleaf-grozny.online": {
-    "notified": false
-  },
   "greenleaf-grozny.ru": {
     "notified": false
   },
   "grozrab.com": {
-    "notified": false
-  },
-  "grozrab.online": {
     "notified": false
   },
   "grozrab.ru": {
@@ -133,9 +109,6 @@
   },
   "hotelchechen.ru": {
     "notified": true
-  },
-  "infochr.online": {
-    "notified": false
   },
   "infochr.ru": {
     "notified": false
@@ -155,9 +128,6 @@
   "ipotekacentr095.ru": {
     "notified": true
   },
-  "istoreing.online": {
-    "notified": false
-  },
   "istoreing.ru": {
     "notified": true
   },
@@ -165,9 +135,6 @@
     "notified": false
   },
   "klempnerhand.de": {
-    "notified": false
-  },
-  "kormatstroy.online": {
     "notified": false
   },
   "kormatstroy.ru": {
@@ -179,9 +146,6 @@
   "kurort-sernovodsk.ru": {
     "notified": true
   },
-  "laserchr.online": {
-    "notified": false
-  },
   "laserchr.ru": {
     "notified": false
   },
@@ -190,9 +154,6 @@
   },
   "lizama.ru": {
     "notified": true
-  },
-  "loftmen.online": {
-    "notified": false
   },
   "loftmen.ru": {
     "notified": false
@@ -208,9 +169,6 @@
   },
   "medtechfarm.ru": {
     "notified": true
-  },
-  "mixtore.online": {
-    "notified": false
   },
   "mixtore.ru": {
     "notified": false
@@ -269,16 +227,10 @@
   "riyada.ru": {
     "notified": false
   },
-  "riyadasport.online": {
-    "notified": false
-  },
   "riyadasport.ru": {
     "notified": false
   },
   "sadyalab.ru": {
-    "notified": false
-  },
-  "samara-95.online": {
     "notified": false
   },
   "samara-95.ru": {
@@ -287,16 +239,10 @@
   "samara95.ru": {
     "notified": false
   },
-  "samhan.online": {
-    "notified": false
-  },
   "samhan.ru": {
     "notified": false
   },
   "sd95.ru": {
-    "notified": false
-  },
-  "sequoiabotanik.online": {
     "notified": false
   },
   "sequoiabotanik.ru": {
@@ -310,9 +256,6 @@
   },
   "sheymansur.ru": {
     "notified": true
-  },
-  "shkola-berkut.online": {
-    "notified": false
   },
   "shkola-berkut.ru": {
     "notified": false
@@ -333,9 +276,6 @@
     "notified": false
   },
   "theteamrealestate.com": {
-    "notified": false
-  },
-  "vainakh-cafe.online": {
     "notified": false
   },
   "vainakh-cafe.ru": {
@@ -361,9 +301,6 @@
   },
   "zhil095.ru": {
     "notified": true
-  },
-  "zolotayanevesta.online": {
-    "notified": false
   },
   "zolotayanevesta.ru": {
     "notified": false
