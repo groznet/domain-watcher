@@ -125,5 +125,10 @@
     "newgrozny.ru",
     "desha-center.ru"
   ],
-  "check_interval": 300
+  "check_interval": 300,
+  "ignore": [
+    "morgankhant.ru",
+    "vainakhcorp.com",
+    "doorscorp.ru"
+  ]
 }

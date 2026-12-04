@@ -65,6 +65,7 @@ def load_config():
         if not cfg[key]:
             raise ValueError(f"missing {key.upper()} (env var) / '{key}' (config.json)")
 
+    ignored = {normalize_domain(r) for r in cfg.get("ignore", [])} - {None}
     domains, seen = [], set()
     raw_list = cfg.get("domains")
     if not isinstance(raw_list, list):
@@ -73,6 +74,8 @@ def load_config():
         d = normalize_domain(raw)
         if d is None:
             log.warning("ignoring invalid domain in config: %r", raw)
+        elif d in ignored:
+            log.info("ignoring %s (listed in 'ignore')", d)
         elif d in seen:
             log.warning("ignoring duplicate domain in config: %s", d)
         else:
